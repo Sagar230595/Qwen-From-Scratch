@@ -1,0 +1,11 @@
+ipykernel
+jupyter
+torch
+tiktoken
+requests
+numpy
+tqdm
+PyYAML
+matplotlib
+mlflow
+-e .
